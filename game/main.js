@@ -53,7 +53,7 @@ function plane(px,py,s,bank){x.save();x.translate(px,py);x.rotate(bank*Math.PI/1
  txt('WREN OKAFOR',40,-112,17,'#fff','center');
  // tank + scorch
  rr(-95,38,190,42,18,'#2e7da8');txt(S.litres+' L',0,68,28,'#fff','center');
- x.fillStyle='rgba(30,20,15,.75)';x.beginPath();x.ellipse(145,-105,42,18,.5,0,7);x.fill();txt('SCORCHED',145,-112,14,'#ffb74d','center');
+ x.fillStyle='rgba(30,20,15,.85)';x.beginPath();x.ellipse(210,-72,52,20,.35,0,7);x.fill();txt('SCORCHED',210,-66,15,'#ffb74d','center');
  x.restore()}
 function hud(){
  rr(12,10,1000,118,14,'rgba(20,16,24,.88)');
